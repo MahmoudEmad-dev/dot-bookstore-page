@@ -19,7 +19,7 @@ The old site is a set of hand-edited pages: the book list is out of date, it is 
 | Best Practices | 96 | Browser errors were logged to the console | Find the failing request or script in the Console and fix it |
 | SEO | 80 | No meta description and no `<title>` | Add `<meta name="description">` and a `<title>` |
 
-![Lighthouse scores](images/lighthouse-before.png)
+![Lighthouse scores](images/Lighthouse-before.png)
 
 ## 3. Goals
 
